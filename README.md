@@ -145,6 +145,13 @@ Always excited to learn new things.
 
   <!-- CONTRIBUTION-YEARS:START -->
 
+  ### 2027 — January 1 to December 31, 2027
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-2027.svg" />
+    <img src="./profile-3d-contrib/profile-2027.svg" width="100%" alt="3D GitHub contribution graph for calendar year 2027" />
+  </picture>
+
   ### 2026 — January 1 to December 31, 2026
 
   <picture>
@@ -152,14 +159,7 @@ Always excited to learn new things.
     <img src="./profile-3d-contrib/profile-2026.svg" width="100%" alt="3D GitHub contribution graph for calendar year 2026" />
   </picture>
 
-  ### 2025 — January 1 to December 31, 2025
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-2025.svg" />
-    <img src="./profile-3d-contrib/profile-2025.svg" width="100%" alt="3D GitHub contribution graph for calendar year 2025" />
-  </picture>
-
-  ### All years — January 1, 2021 to December 31, 2026
+  ### All years — January 1, 2021 to December 31, 2027
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-all-years.svg" />
